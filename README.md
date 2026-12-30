@@ -13,6 +13,6 @@ Static site for bringoutyerdead.net. Plain HTML, CSS and JavaScript, no build st
 ## Notes for whoever works on this next
 - The full record (accounts, DNS, secrets, Kirk's content decisions) is the "claude/BOYD website.md" doc in the BOYD Management project.
 - The setlist.fm secret is currently named `SETLISTFM_API_KEY_2`; the code accepts either name.
-- The Watch section is a plain link to one featured video: the `href` on `#video` in `index.html`.
+- The Watch player shows one featured video, set by `data-video` on `#video` in `index.html`.
 - Cloudflare's DNS zone also holds the IONOS email and Brevo records. Don't touch them when changing the site.
 - A new or changed secret takes effect on the next deploy; push an empty commit to redeploy.
