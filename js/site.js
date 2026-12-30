@@ -143,7 +143,7 @@ const vid = $('#video');
 if (vid) vid.addEventListener('click', e => {
   if (window.self !== window.top) return;
   e.preventDefault();
-  vid.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=${vid.dataset.list}&autoplay=1" title="Bring Out Yer Dead videos" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+  vid.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${vid.dataset.video}?autoplay=1&rel=0" title="Bring Out Yer Dead videos" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
 });
 
 
