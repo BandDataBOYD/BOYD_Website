@@ -138,15 +138,6 @@ if (picker) {
   }).catch(() => {});
 }
 
-/* ---------- video: embed when hosted, link out when framed ---------- */
-const vid = $('#video');
-if (vid) vid.addEventListener('click', e => {
-  if (window.self !== window.top) return;
-  e.preventDefault();
-  vid.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${vid.dataset.video}?autoplay=1&rel=0" title="Bring Out Yer Dead videos" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
-});
-
-
 /* ---------- photo gallery + lightbox ---------- */
 const PHOTOS = [
   ['banner-wide', '', 'The full band under the Bring Out Yer Dead banner'],
